@@ -12,7 +12,7 @@ npx kuma-pr <PR REPO, YOU CAN COPY>
 If you don't have Node.js (`npx`) installed, you can use the following command to run the docker container directly.
 
 ```bash
-docker run --rm -it -p 3000:3000 -p 3001:3001 --pull always -e 'UPTIME_KUMA_GH_REPO=<PR REPO, YOU CAN COPY>' louislam/uptime-kuma:pr-test2
+docker run --rm -it -p 3000:3000 -p 3001:3001 --pull always -e 'UPTIME_KUMA_GH_REPO=<PR REPO, YOU CAN COPY>' louislam/uptime-kuma:pr-test3
 ```
 
 Example: UPTIME_KUMA_GH_REPO=`chakflying:fix/beat-schedule-delay`
@@ -34,7 +34,7 @@ Sometimes if the test image is too old, `npm install` will be slow because it is
 Update the image might help:
 
 ```bash
-docker pull louislam/uptime-kuma:pr-test2
+docker pull louislam/uptime-kuma:pr-test3
 ```
 
 ### Test v1.X PRs
