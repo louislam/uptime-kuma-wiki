@@ -1,11 +1,11 @@
 {
-    "lastUpdate": "2026-11-23T16:11:13.099Z",
+    "lastUpdate": "2026-11-29T04:32:49.828Z",
     "apps": [
         {
             "name": "AutoKuma",
             "githubRepo": "https://github.com/BigBoot/AutoKuma",
             "description": "Automates the creation of Monitors based on Docker container labels. Additionally provides a CLI for Uptime Kuma.",
-            "githubStars": 938,
+            "githubStars": 946,
             "lastUpdate": "2026-06-18"
         },
         {
@@ -25,8 +25,8 @@
             "name": "Kuma Mieru",
             "githubRepo": "https://github.com/Alice39s/kuma-mieru",
             "description": "A 3rd-party Uptime Kuma monitoring dashboard built on Next.js, TypeScript and Recharts.",
-            "githubStars": 827,
-            "lastUpdate": "2026-11-19"
+            "githubStars": 828,
+            "lastUpdate": "2026-11-26"
         },
         {
             "name": "Kuma Zabbix Bridge",
@@ -121,7 +121,7 @@
             "name": "Nightbell",
             "githubRepo": "https://github.com/riveerxd/nightbell",
             "description": "Android app that reads Uptime Kuma's /metrics and rings like a phone call when an urgent monitor goes down, until you acknowledge it. Can also run its own HTTP, ping, TCP and UDP checks from the phone. Free and open source.",
-            "githubStars": 74,
+            "githubStars": 77,
             "lastUpdate": "2026-11-16"
         },
         {
@@ -135,7 +135,7 @@
             "name": "Streamdeck Uptime Kuma",
             "githubRepo": "https://github.com/MarlBurroW/Streamdeck-Uptime-Kuma",
             "description": "An Uptime Kuma plugin for Elgato Streamdeck",
-            "githubStars": 60,
+            "githubStars": 61,
             "lastUpdate": "2024-02-04"
         },
         {
