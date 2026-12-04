@@ -279,6 +279,12 @@ Run Uptime Kuma on [Selfhost.dev](https://selfhost.dev/): the official `louislam
 
 [![Deploy on Selfhost.dev](https://selfhost.dev/logos/deploy-on-selfhost.svg)](https://selfhost.dev/deploy/uptime-kuma/?utm_source=uptime-kuma&utm_medium=wiki&utm_campaign=oss_partnerships)
 
+#### Weeny.Cloud
+
+Deploy Uptime Kuma on a VM with root access and a private HTTPS address. Choose an always-on server for continuous monitoring.
+
+[![Deploy on Weeny.Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/uptime-kuma)
+
 ### Others
 
 #### uptime-kuma-helper
