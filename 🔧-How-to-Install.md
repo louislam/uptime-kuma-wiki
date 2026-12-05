@@ -285,6 +285,12 @@ Deploy Uptime Kuma on a VM with root access and a private HTTPS address. Choose 
 
 [![Deploy on Weeny.Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/uptime-kuma)
 
+#### Appdonia
+
+Run with one click on [Appdonia](https://appdonia.com/): the official `louislam/uptime-kuma:2` image on your own server, with a persistent volume for `/app/data` and HTTPS for your domain or a free Appdonia address. On first open, create the admin account.
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/uptime-kuma)
+
 ### Others
 
 #### uptime-kuma-helper
