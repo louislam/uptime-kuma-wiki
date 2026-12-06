@@ -1,11 +1,11 @@
 {
-    "lastUpdate": "2026-11-29T04:32:49.828Z",
+    "lastUpdate": "2026-12-06T04:47:46.567Z",
     "apps": [
         {
             "name": "AutoKuma",
             "githubRepo": "https://github.com/BigBoot/AutoKuma",
             "description": "Automates the creation of Monitors based on Docker container labels. Additionally provides a CLI for Uptime Kuma.",
-            "githubStars": 946,
+            "githubStars": 954,
             "lastUpdate": "2026-06-18"
         },
         {
@@ -25,8 +25,8 @@
             "name": "Kuma Mieru",
             "githubRepo": "https://github.com/Alice39s/kuma-mieru",
             "description": "A 3rd-party Uptime Kuma monitoring dashboard built on Next.js, TypeScript and Recharts.",
-            "githubStars": 828,
-            "lastUpdate": "2026-11-26"
+            "githubStars": 829,
+            "lastUpdate": "2026-12-03"
         },
         {
             "name": "Kuma Zabbix Bridge",
@@ -61,7 +61,7 @@
             "githubRepo": "https://github.com/falagutera/kuma-sla",
             "description": "A self-hosted, read-only SLA dashboard for Uptime Kuma: per-service uptime over today / 7d / 30d / 90d / 6m / 1y, with per-domain YAML routing.",
             "githubStars": 0,
-            "lastUpdate": "2026-11-13"
+            "lastUpdate": "2026-12-02"
         },
         {
             "name": "KumaAlert",
@@ -88,7 +88,7 @@
             "githubRepo": "https://github.com/toadstule/kumacub",
             "description": "Schedule and run local (Nagios-compatible) checks; push results to Uptime Kuma.",
             "githubStars": 2,
-            "lastUpdate": "2026-11-20"
+            "lastUpdate": "2026-12-03"
         },
         {
             "name": "KumaStatusBar",
@@ -121,8 +121,8 @@
             "name": "Nightbell",
             "githubRepo": "https://github.com/riveerxd/nightbell",
             "description": "Android app that reads Uptime Kuma's /metrics and rings like a phone call when an urgent monitor goes down, until you acknowledge it. Can also run its own HTTP, ping, TCP and UDP checks from the phone. Free and open source.",
-            "githubStars": 77,
-            "lastUpdate": "2026-11-16"
+            "githubStars": 81,
+            "lastUpdate": "2026-12-01"
         },
         {
             "name": "S3 Health",
