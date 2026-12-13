@@ -34,11 +34,13 @@ cd <uptime-kuma-directory>
 # Update from git
 git fetch --all --tags
 git checkout 2.5.13 --force
+# Or check out the latest tagged release:
+# git checkout "$(git describe --tags --abbrev=0 origin/master)" --force
 
 # Install dependencies and prebuilt
 npm install --omit dev --no-audit
 npm run download-dist
 
 # Restart
-pm2 restart uptime-kuma
+pm2 restart uptime-kuma --update-env
 ```
