@@ -291,6 +291,12 @@ Run with one click on [Appdonia](https://appdonia.com/): the official `louislam/
 
 [![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/uptime-kuma)
 
+#### Control Plane
+
+Install Uptime Kuma from the [Control Plane](https://controlplane.com/) template catalog: the official `louislam/uptime-kuma` image as a single instance, with SQLite on a persistent volume at `/app/data`. It starts with public access off, so you create the admin account over `cpln port-forward`, then switch public access on to serve the dashboard and status pages on an HTTPS `*.cpln.app` address. The Helm chart is [open source](https://github.com/controlplane-com/templates/tree/main/uptime-kuma).
+
+[![Deploy on Control Plane](https://docs.controlplane.com/images/deploy-on-controlplane.svg)](https://docs.controlplane.com/template-catalog/templates/uptime-kuma?utm_source=uptime-kuma-wiki&utm_medium=docs&utm_campaign=upstream-uptime-kuma)
+
 ### Others
 
 #### uptime-kuma-helper
