@@ -291,6 +291,12 @@ Run with one click on [Appdonia](https://appdonia.com/): the official `louislam/
 
 [![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/uptime-kuma)
 
+#### NoctHost
+
+Run with one click on [NoctHost](https://nocthost.com/): the official `louislam/uptime-kuma:2` image with Docker on your own Ubuntu 24.04 cloud server (Vultr, DigitalOcean, Hetzner or Linode), with `/app/data` in a Docker volume and root access over SSH. The admin account is created on first boot; its password is shown in the NoctHost dashboard.
+
+[![Deploy on NoctHost](https://nocthost.com/deploy-on-nocthost.svg)](https://nocthost.com/apps/uptime-kuma)
+
 #### Control Plane
 
 Run Uptime Kuma from the [Control Plane](https://controlplane.com/) template catalog: the official `louislam/uptime-kuma` image on a persistent volume with daily snapshots, served over HTTPS on a `*.cpln.app` address or your own domain. The admin account is created from a secret on first start, and monitors can reach private services running alongside it.
