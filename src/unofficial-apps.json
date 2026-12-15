@@ -1,11 +1,11 @@
 {
-    "lastUpdate": "2026-12-06T04:47:46.567Z",
+    "lastUpdate": "2026-12-13T10:44:20.538Z",
     "apps": [
         {
             "name": "AutoKuma",
             "githubRepo": "https://github.com/BigBoot/AutoKuma",
             "description": "Automates the creation of Monitors based on Docker container labels. Additionally provides a CLI for Uptime Kuma.",
-            "githubStars": 954,
+            "githubStars": 960,
             "lastUpdate": "2026-06-18"
         },
         {
@@ -25,15 +25,15 @@
             "name": "Kuma Mieru",
             "githubRepo": "https://github.com/Alice39s/kuma-mieru",
             "description": "A 3rd-party Uptime Kuma monitoring dashboard built on Next.js, TypeScript and Recharts.",
-            "githubStars": 829,
-            "lastUpdate": "2026-12-03"
+            "githubStars": 833,
+            "lastUpdate": "2026-12-10"
         },
         {
             "name": "Kuma Zabbix Bridge",
             "githubRepo": "https://github.com/Hacking-Lab/kuma-zabbix-bridge",
             "description": "Bringing Zabbix Status to Kuma (Kuma to Zabbix Bridge)",
             "githubStars": 1,
-            "lastUpdate": "2026-11-11"
+            "lastUpdate": "2026-12-08"
         },
         {
             "name": "kuma-gate",
@@ -88,7 +88,7 @@
             "githubRepo": "https://github.com/toadstule/kumacub",
             "description": "Schedule and run local (Nagios-compatible) checks; push results to Uptime Kuma.",
             "githubStars": 2,
-            "lastUpdate": "2026-12-03"
+            "lastUpdate": "2026-12-08"
         },
         {
             "name": "KumaStatusBar",
@@ -121,7 +121,7 @@
             "name": "Nightbell",
             "githubRepo": "https://github.com/riveerxd/nightbell",
             "description": "Android app that reads Uptime Kuma's /metrics and rings like a phone call when an urgent monitor goes down, until you acknowledge it. Can also run its own HTTP, ping, TCP and UDP checks from the phone. Free and open source.",
-            "githubStars": 81,
+            "githubStars": 82,
             "lastUpdate": "2026-12-01"
         },
         {
@@ -183,7 +183,7 @@
             "name": "uptime-kuma-api (Python)",
             "githubRepo": "https://github.com/lucasheld/uptime-kuma-api",
             "description": "A wrapper for the Uptime Kuma Socket.IO API",
-            "githubStars": 397,
+            "githubStars": 398,
             "lastUpdate": "2024-04-05"
         },
         {
