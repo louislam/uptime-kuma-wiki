@@ -293,7 +293,14 @@ Run with one click on [Appdonia](https://appdonia.com/): the official `louislam/
 
 #### Control Plane
 
-Install Uptime Kuma from the [Control Plane](https://controlplane.com/) template catalog: the official `louislam/uptime-kuma` image as a single instance, with SQLite on a persistent volume at `/app/data`. It starts with public access off, so you create the admin account over `cpln port-forward`, then switch public access on to serve the dashboard and status pages on an HTTPS `*.cpln.app` address. The Helm chart is [open source](https://github.com/controlplane-com/templates/tree/main/uptime-kuma).
+Run Uptime Kuma on [Control Plane](https://controlplane.com/) from its template catalog, in the AWS, GCP or Azure region you choose, with no server to manage:
+
+- **No open setup page:** the admin account is created from a Control Plane secret before the dashboard goes live.
+- **Monitor private services too:** checks reach the other workloads you run alongside it by their internal address, without exposing them.
+- **HTTPS** for the dashboard and status pages on a `*.cpln.app` address or your own domain, with history kept on a volume with daily snapshots.
+- **Logs and metrics in the console** with nothing to set up, and [usage-based pricing](https://controlplane.com/pricing) with no contracts or minimums.
+
+The official `louislam/uptime-kuma` image, as a single instance. Control Plane maintains the open-source [Helm chart](https://github.com/controlplane-com/templates/tree/main/uptime-kuma).
 
 [![Deploy on Control Plane](https://docs.controlplane.com/images/deploy-on-controlplane.svg)](https://docs.controlplane.com/template-catalog/templates/uptime-kuma?utm_source=uptime-kuma-wiki&utm_medium=docs&utm_campaign=upstream-uptime-kuma)
 
