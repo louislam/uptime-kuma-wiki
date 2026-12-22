@@ -1,11 +1,11 @@
 {
-    "lastUpdate": "2026-12-20T02:47:26.396Z",
+    "lastUpdate": "2026-12-22T14:30:56.316Z",
     "apps": [
         {
             "name": "AutoKuma",
             "githubRepo": "https://github.com/BigBoot/AutoKuma",
             "description": "Automates the creation of Monitors based on Docker container labels. Additionally provides a CLI for Uptime Kuma.",
-            "githubStars": 959,
+            "githubStars": 964,
             "lastUpdate": "2026-06-18"
         },
         {
@@ -25,8 +25,8 @@
             "name": "Kuma Mieru",
             "githubRepo": "https://github.com/Alice39s/kuma-mieru",
             "description": "A 3rd-party Uptime Kuma monitoring dashboard built on Next.js, TypeScript and Recharts.",
-            "githubStars": 835,
-            "lastUpdate": "2026-12-19"
+            "githubStars": 837,
+            "lastUpdate": "2026-12-22"
         },
         {
             "name": "Kuma Zabbix Bridge",
@@ -40,7 +40,7 @@
             "githubRepo": "https://github.com/falagutera/kuma-gate",
             "description": "A sign-in in front of Uptime Kuma for several people: local accounts with password and TOTP, a Mastodon instance or any OpenID Connect provider, with an allowlist. Status pages, badges and push URLs stay public.",
             "githubStars": 0,
-            "lastUpdate": "2026-12-17"
+            "lastUpdate": "2026-12-21"
         },
         {
             "name": "kuma-repoter",
@@ -61,7 +61,7 @@
             "githubRepo": "https://github.com/falagutera/kuma-sla",
             "description": "A self-hosted, read-only SLA dashboard for Uptime Kuma: per-service uptime over today / 7d / 30d / 90d / 6m / 1y, with per-domain YAML routing.",
             "githubStars": 0,
-            "lastUpdate": "2026-12-17"
+            "lastUpdate": "2026-12-21"
         },
         {
             "name": "KumaAlert",
@@ -100,7 +100,7 @@
             "name": "KumaUptime (macOS)",
             "githubRepo": "https://github.com/CallumJRobertson/Kuma-Uptime-Manager-MacOS",
             "description": "A native macOS menu bar app for monitoring Uptime Kuma servers. Supports private API mode, public status pages, notifications, and in-app monitor creation.",
-            "githubStars": 12,
+            "githubStars": 13,
             "lastUpdate": "2026-03-21"
         },
         {
@@ -155,7 +155,7 @@
             "name": "Uptime Kuma Notifier",
             "githubRepo": "https://github.com/unicornops/uptime-kuma-notifier",
             "description": "A macOS menu bar app that displays the status of your Uptime Kuma monitors and sends notifications when their status changes.",
-            "githubStars": 6,
+            "githubStars": 7,
             "lastUpdate": "2026-10-04"
         },
         {
@@ -164,6 +164,13 @@
             "description": "A lightweight monitoring agent with Go, Python, and shell implementations, designed to send network uptime data to Uptime Kuma's Push Monitor.",
             "githubStars": 20,
             "lastUpdate": "2025-12-08"
+        },
+        {
+            "name": "Uptime Kuma Remote Probe (Go)",
+            "githubRepo": "https://github.com/bmericc/uptime-kuma-remote-probe",
+            "description": "Lightweight Go remote probe for Uptime Kuma Push monitors. Runs as a standalone Linux systemd service without Docker or .NET; DEB/RPM packages and HTTP, TCP, ICMP, DNS and TLS checks.",
+            "githubStars": 0,
+            "lastUpdate": "2026-12-21"
         },
         {
             "name": "Uptime Kuma Rest Api Library",
@@ -199,13 +206,6 @@
             "description": "Simple migrator from UptimeRobot to UptimeKuma",
             "githubStars": 13,
             "lastUpdate": "2023-05-24"
-        },
-        {
-            "name": "Uptime Kuma Remote Probe (Go)",
-            "githubRepo": "https://github.com/bmericc/uptime-kuma-remote-probe",
-            "description": "Lightweight Go remote probe for Uptime Kuma Push monitors. Runs as a standalone Linux systemd service without Docker or .NET; DEB/RPM packages and HTTP, TCP, ICMP, DNS and TLS checks.",
-            "githubStars": 0,
-            "lastUpdate": "2026-12-21"
         },
         {
             "name": "UptimeKumaRemoteProbe",
