@@ -201,6 +201,13 @@
             "lastUpdate": "2023-05-24"
         },
         {
+            "name": "Uptime Kuma Remote Probe (Go)",
+            "githubRepo": "https://github.com/bmericc/uptime-kuma-remote-probe",
+            "description": "Lightweight Go remote probe for Uptime Kuma Push monitors. Runs as a standalone Linux systemd service without Docker or .NET; DEB/RPM packages and HTTP, TCP, ICMP, DNS and TLS checks.",
+            "githubStars": 0,
+            "lastUpdate": "2026-12-21"
+        },
+        {
             "name": "UptimeKumaRemoteProbe",
             "githubRepo": "https://github.com/zimbres/UptimeKumaRemoteProbe",
             "description": "A Remote Probe to work with Uptime Kuma \"Push\" monitor type.",
