@@ -2,6 +2,12 @@
     "lastUpdate": "2026-12-27T03:21:37.960Z",
     "apps": [
         {
+            "name": "Amonit",
+            "url": "https://www.amonit.dev/docs/uptime-kuma/",
+            "description": "Hosted on-call alerting that reads Uptime Kuma's webhook notification: a monitor going down pages whoever is on call by push notification and phone call, with schedules and escalation, and going up resolves the alert. Commercial, free for up to 5 users.",
+            "githubStars": 0
+        },
+        {
             "name": "AutoKuma",
             "githubRepo": "https://github.com/BigBoot/AutoKuma",
             "description": "Automates the creation of Monitors based on Docker container labels. Additionally provides a CLI for Uptime Kuma.",
