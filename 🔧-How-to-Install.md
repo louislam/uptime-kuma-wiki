@@ -137,6 +137,12 @@ Replicator Kuma extends the uptime-kuma project by adding support for replicatin
 
 https://github.com/Sid-Sun/replicator-kuma
 
+#### Homeio
+
+Install Uptime Kuma from the Homeio Store on your own Linux server. The official Docker image is used with persistent local storage. Tested on Debian 12, Ubuntu 24.04 and DietPi ARM64 using Homeio 2.1.3.
+
+https://homeio.app/store/uptime-kuma
+
 ### Native Debian Package
 
 Native package / apt repository for Debian 13 systems, runs Uptime Kuma as hardened systemd service:
