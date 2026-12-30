@@ -33,7 +33,7 @@ cd <uptime-kuma-directory>
 
 # Update from git
 git fetch --all --tags
-git checkout 2.5.13 --force
+git checkout 2.5.14 --force
 
 # Install dependencies and prebuilt
 npm install --omit dev --no-audit
